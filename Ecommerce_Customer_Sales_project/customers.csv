@@ -1,0 +1,501 @@
+customer_id,first_name,last_name,email,city,state,region,segment,join_date
+1,Aarav,Nair,customer1@email.com,Hyderabad,Telangana,South,Regular,2023-05-23
+2,Amit,Pillai,customer2@email.com,Hyderabad,Telangana,South,Regular,2024-03-08
+3,Aarav,Patel,customer3@email.com,Delhi,Delhi,North,Regular,2024-06-01
+4,Aarav,Pillai,customer4@email.com,Vadodara,Gujarat,West,Regular,2024-10-27
+5,Sara,Reddy,customer5@email.com,Guwahati,Assam,East,Regular,2023-10-12
+6,Rohit,Gupta,customer6@email.com,Mumbai,Maharashtra,West,Premium,2023-12-15
+7,Arjun,Joshi,customer7@email.com,Jaipur,Rajasthan,North,VIP,2023-12-11
+8,Aditya,Mehta,customer8@email.com,Hyderabad,Telangana,South,Regular,2023-12-19
+9,Krishna,Verma,customer9@email.com,Vadodara,Gujarat,West,Premium,2024-07-03
+10,Deepa,Mehta,customer10@email.com,Hyderabad,Telangana,South,Regular,2023-10-28
+11,Kavita,Rao,customer11@email.com,Vadodara,Gujarat,West,Regular,2024-12-22
+12,Vivaan,Reddy,customer12@email.com,Bangalore,Karnataka,South,Premium,2023-03-23
+13,Meera,Singh,customer13@email.com,Ahmedabad,Gujarat,West,Regular,2024-04-09
+14,Sai,Rao,customer14@email.com,Bhopal,Madhya Pradesh,Central,Regular,2024-11-17
+15,Suresh,Patel,customer15@email.com,Jaipur,Rajasthan,North,Premium,2023-06-25
+16,Vikram,Reddy,customer16@email.com,Guwahati,Assam,East,Regular,2024-01-24
+17,Deepa,Pillai,customer17@email.com,Jaipur,Rajasthan,North,Regular,2023-11-29
+18,Ayaan,Verma,customer18@email.com,Delhi,Delhi,North,Premium,2024-02-15
+19,Aditya,Joshi,customer19@email.com,Jaipur,Rajasthan,North,VIP,2024-08-03
+20,Reyansh,Banerjee,customer20@email.com,Chandigarh,Punjab,North,Regular,2024-10-20
+21,Arjun,Nair,customer21@email.com,Nagpur,Maharashtra,West,Regular,2024-07-28
+22,Krishna,Choudhary,customer22@email.com,Guwahati,Assam,East,Regular,2024-08-20
+23,Diya,Reddy,customer23@email.com,Indore,Madhya Pradesh,Central,VIP,2023-05-22
+24,Isha,Patel,customer24@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-04-23
+25,Rahul,Gupta,customer25@email.com,Chennai,Tamil Nadu,South,Premium,2024-03-08
+26,Aditya,Mehta,customer26@email.com,Vadodara,Gujarat,West,Regular,2024-04-24
+27,Krishna,Pillai,customer27@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-01-12
+28,Amit,Pillai,customer28@email.com,Hyderabad,Telangana,South,Premium,2024-10-18
+29,Vihaan,Iyer,customer29@email.com,Chandigarh,Punjab,North,Regular,2024-04-09
+30,Vikram,Nair,customer30@email.com,Mumbai,Maharashtra,West,VIP,2023-07-02
+31,Deepa,Singh,customer31@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-11-02
+32,Neha,Joshi,customer32@email.com,Coimbatore,Tamil Nadu,South,Regular,2023-06-15
+33,Rohit,Mukherjee,customer33@email.com,Guwahati,Assam,East,VIP,2024-09-05
+34,Isha,Sharma,customer34@email.com,Chandigarh,Punjab,North,Regular,2024-01-07
+35,Ayaan,Verma,customer35@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-08-03
+36,Aditya,Banerjee,customer36@email.com,Bangalore,Karnataka,South,Premium,2024-06-29
+37,Arjun,Banerjee,customer37@email.com,Chennai,Tamil Nadu,South,VIP,2023-06-19
+38,Kiara,Agarwal,customer38@email.com,Jaipur,Rajasthan,North,Regular,2023-08-05
+39,Rohit,Joshi,customer39@email.com,Guwahati,Assam,East,Premium,2024-02-13
+40,Aadhya,Mukherjee,customer40@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-09-11
+41,Aditya,Das,customer41@email.com,Ahmedabad,Gujarat,West,Regular,2024-07-21
+42,Priya,Reddy,customer42@email.com,Ahmedabad,Gujarat,West,Regular,2024-12-25
+43,Ayaan,Patel,customer43@email.com,Delhi,Delhi,North,VIP,2023-12-05
+44,Kiara,Reddy,customer44@email.com,Bangalore,Karnataka,South,Regular,2024-05-12
+45,Riya,Kumar,customer45@email.com,Pune,Maharashtra,West,Premium,2024-08-07
+46,Isha,Reddy,customer46@email.com,Bhubaneswar,Odisha,East,Premium,2024-02-21
+47,Vihaan,Singh,customer47@email.com,Pune,Maharashtra,West,Premium,2023-12-29
+48,Sara,Mishra,customer48@email.com,Patna,Bihar,East,Premium,2023-02-25
+49,Vivaan,Mehta,customer49@email.com,Hyderabad,Telangana,South,Premium,2023-04-22
+50,Reyansh,Joshi,customer50@email.com,Ahmedabad,Gujarat,West,Regular,2023-05-24
+51,Sai,Nair,customer51@email.com,Patna,Bihar,East,Regular,2023-03-19
+52,Pooja,Pillai,customer52@email.com,Nagpur,Maharashtra,West,Regular,2024-10-29
+53,Sneha,Sharma,customer53@email.com,Guwahati,Assam,East,VIP,2023-08-31
+54,Sara,Banerjee,customer54@email.com,Kolkata,West Bengal,East,Regular,2024-02-15
+55,Sai,Mehta,customer55@email.com,Delhi,Delhi,North,Regular,2024-02-04
+56,Deepa,Mishra,customer56@email.com,Jaipur,Rajasthan,North,Regular,2024-12-14
+57,Amit,Banerjee,customer57@email.com,Guwahati,Assam,East,Regular,2023-10-31
+58,Vivaan,Choudhary,customer58@email.com,Pune,Maharashtra,West,Premium,2023-03-04
+59,Vivaan,Verma,customer59@email.com,Chandigarh,Punjab,North,Regular,2024-05-29
+60,Sai,Verma,customer60@email.com,Coimbatore,Tamil Nadu,South,VIP,2023-03-24
+61,Aditya,Agarwal,customer61@email.com,Kolkata,West Bengal,East,Regular,2023-08-29
+62,Vihaan,Choudhary,customer62@email.com,Indore,Madhya Pradesh,Central,Regular,2024-08-31
+63,Neha,Patel,customer63@email.com,Delhi,Delhi,North,Regular,2024-08-20
+64,Kiara,Das,customer64@email.com,Bhubaneswar,Odisha,East,VIP,2023-07-29
+65,Ayaan,Nair,customer65@email.com,Chandigarh,Punjab,North,Regular,2024-11-18
+66,Aadhya,Das,customer66@email.com,Lucknow,Uttar Pradesh,North,VIP,2023-03-16
+67,Aadhya,Agarwal,customer67@email.com,Mumbai,Maharashtra,West,VIP,2023-04-13
+68,Riya,Joshi,customer68@email.com,Bangalore,Karnataka,South,Regular,2023-05-16
+69,Kavita,Patel,customer69@email.com,Bhopal,Madhya Pradesh,Central,Premium,2024-01-14
+70,Sai,Mishra,customer70@email.com,Lucknow,Uttar Pradesh,North,Premium,2024-12-21
+71,Neha,Mukherjee,customer71@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-07-21
+72,Deepa,Singh,customer72@email.com,Lucknow,Uttar Pradesh,North,VIP,2023-05-18
+73,Vihaan,Singh,customer73@email.com,Jaipur,Rajasthan,North,Premium,2023-06-09
+74,Ishaan,Agarwal,customer74@email.com,Jaipur,Rajasthan,North,Regular,2023-12-18
+75,Amit,Nair,customer75@email.com,Pune,Maharashtra,West,Regular,2023-09-15
+76,Aditya,Shah,customer76@email.com,Delhi,Delhi,North,Premium,2023-02-15
+77,Ananya,Kumar,customer77@email.com,Mumbai,Maharashtra,West,Premium,2023-09-26
+78,Vikram,Mishra,customer78@email.com,Kolkata,West Bengal,East,Regular,2024-03-13
+79,Aarav,Singh,customer79@email.com,Guwahati,Assam,East,Regular,2024-12-08
+80,Riya,Verma,customer80@email.com,Chennai,Tamil Nadu,South,Premium,2024-08-19
+81,Arjun,Shah,customer81@email.com,Guwahati,Assam,East,Regular,2023-11-12
+82,Kavita,Verma,customer82@email.com,Bhopal,Madhya Pradesh,Central,Premium,2023-08-04
+83,Amit,Singh,customer83@email.com,Ahmedabad,Gujarat,West,Regular,2024-07-27
+84,Neha,Kumar,customer84@email.com,Patna,Bihar,East,VIP,2023-08-31
+85,Pooja,Gupta,customer85@email.com,Kolkata,West Bengal,East,Premium,2023-01-26
+86,Vikram,Das,customer86@email.com,Kolkata,West Bengal,East,Premium,2024-02-26
+87,Krishna,Gupta,customer87@email.com,Ahmedabad,Gujarat,West,Premium,2023-04-21
+88,Meera,Verma,customer88@email.com,Indore,Madhya Pradesh,Central,Premium,2023-08-16
+89,Sneha,Mishra,customer89@email.com,Pune,Maharashtra,West,Regular,2023-08-22
+90,Aarav,Joshi,customer90@email.com,Ahmedabad,Gujarat,West,Regular,2023-10-13
+91,Rohit,Nair,customer91@email.com,Bangalore,Karnataka,South,Regular,2024-06-05
+92,Amit,Pillai,customer92@email.com,Indore,Madhya Pradesh,Central,Regular,2023-01-29
+93,Kavita,Nair,customer93@email.com,Hyderabad,Telangana,South,Regular,2023-09-29
+94,Vihaan,Agarwal,customer94@email.com,Delhi,Delhi,North,Regular,2023-11-18
+95,Neha,Mukherjee,customer95@email.com,Patna,Bihar,East,Regular,2024-08-13
+96,Krishna,Verma,customer96@email.com,Pune,Maharashtra,West,Premium,2023-01-02
+97,Deepa,Pillai,customer97@email.com,Coimbatore,Tamil Nadu,South,Premium,2024-11-17
+98,Diya,Shah,customer98@email.com,Pune,Maharashtra,West,Regular,2024-11-11
+99,Neha,Das,customer99@email.com,Chandigarh,Punjab,North,Premium,2023-05-08
+100,Kiara,Iyer,customer100@email.com,Lucknow,Uttar Pradesh,North,Premium,2023-12-01
+101,Suresh,Iyer,customer101@email.com,Indore,Madhya Pradesh,Central,Regular,2023-07-16
+102,Amit,Mehta,customer102@email.com,Patna,Bihar,East,Premium,2023-06-28
+103,Priya,Iyer,customer103@email.com,Vadodara,Gujarat,West,Regular,2023-01-01
+104,Ishaan,Joshi,customer104@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-08-16
+105,Rahul,Das,customer105@email.com,Vadodara,Gujarat,West,Regular,2024-03-28
+106,Kiara,Banerjee,customer106@email.com,Pune,Maharashtra,West,Premium,2023-06-23
+107,Ishaan,Mukherjee,customer107@email.com,Bangalore,Karnataka,South,Premium,2024-09-26
+108,Aditya,Reddy,customer108@email.com,Chandigarh,Punjab,North,Premium,2023-08-19
+109,Arjun,Sharma,customer109@email.com,Pune,Maharashtra,West,Regular,2024-05-01
+110,Meera,Patel,customer110@email.com,Vadodara,Gujarat,West,Regular,2024-10-06
+111,Reyansh,Mehta,customer111@email.com,Bhubaneswar,Odisha,East,Regular,2023-09-07
+112,Rahul,Sharma,customer112@email.com,Chennai,Tamil Nadu,South,Premium,2023-04-20
+113,Ayaan,Gupta,customer113@email.com,Patna,Bihar,East,Premium,2024-12-13
+114,Aadhya,Verma,customer114@email.com,Coimbatore,Tamil Nadu,South,Regular,2023-05-05
+115,Arjun,Mishra,customer115@email.com,Nagpur,Maharashtra,West,Premium,2024-07-26
+116,Ananya,Mishra,customer116@email.com,Vadodara,Gujarat,West,Premium,2024-05-31
+117,Sneha,Pillai,customer117@email.com,Patna,Bihar,East,Regular,2023-06-12
+118,Aadhya,Nair,customer118@email.com,Kochi,Kerala,South,Premium,2024-10-14
+119,Rohit,Mukherjee,customer119@email.com,Jaipur,Rajasthan,North,Regular,2023-09-02
+120,Aadhya,Patel,customer120@email.com,Jaipur,Rajasthan,North,Premium,2023-08-29
+121,Ananya,Das,customer121@email.com,Jaipur,Rajasthan,North,Premium,2023-03-24
+122,Arjun,Reddy,customer122@email.com,Chennai,Tamil Nadu,South,Regular,2023-06-06
+123,Aditya,Shah,customer123@email.com,Pune,Maharashtra,West,Regular,2024-07-09
+124,Sara,Verma,customer124@email.com,Nagpur,Maharashtra,West,Regular,2024-03-06
+125,Kavita,Choudhary,customer125@email.com,Indore,Madhya Pradesh,Central,VIP,2023-01-21
+126,Myra,Banerjee,customer126@email.com,Bhubaneswar,Odisha,East,Regular,2023-12-27
+127,Rohit,Mehta,customer127@email.com,Lucknow,Uttar Pradesh,North,Premium,2024-03-05
+128,Vikram,Pillai,customer128@email.com,Guwahati,Assam,East,Premium,2023-08-14
+129,Ayaan,Nair,customer129@email.com,Kochi,Kerala,South,Regular,2023-01-30
+130,Ananya,Mehta,customer130@email.com,Indore,Madhya Pradesh,Central,Premium,2024-04-23
+131,Neha,Pillai,customer131@email.com,Chennai,Tamil Nadu,South,Regular,2024-02-08
+132,Priya,Sharma,customer132@email.com,Bhubaneswar,Odisha,East,Regular,2024-03-14
+133,Meera,Mishra,customer133@email.com,Chennai,Tamil Nadu,South,Regular,2023-09-24
+134,Ananya,Joshi,customer134@email.com,Indore,Madhya Pradesh,Central,Regular,2023-12-12
+135,Krishna,Shah,customer135@email.com,Indore,Madhya Pradesh,Central,Regular,2023-03-25
+136,Aarav,Pillai,customer136@email.com,Kochi,Kerala,South,Regular,2023-12-25
+137,Rahul,Patel,customer137@email.com,Ahmedabad,Gujarat,West,Premium,2024-10-29
+138,Rohit,Sharma,customer138@email.com,Delhi,Delhi,North,VIP,2023-07-24
+139,Neha,Kumar,customer139@email.com,Mumbai,Maharashtra,West,Regular,2024-04-29
+140,Priya,Joshi,customer140@email.com,Hyderabad,Telangana,South,Regular,2023-09-20
+141,Sai,Agarwal,customer141@email.com,Bhopal,Madhya Pradesh,Central,Premium,2023-04-28
+142,Ishaan,Singh,customer142@email.com,Kolkata,West Bengal,East,Regular,2023-11-16
+143,Amit,Mehta,customer143@email.com,Bhubaneswar,Odisha,East,Regular,2023-07-23
+144,Priya,Reddy,customer144@email.com,Bangalore,Karnataka,South,Regular,2023-11-05
+145,Pooja,Singh,customer145@email.com,Vadodara,Gujarat,West,Premium,2024-08-02
+146,Diya,Pillai,customer146@email.com,Delhi,Delhi,North,Regular,2024-01-15
+147,Kiara,Das,customer147@email.com,Bangalore,Karnataka,South,Regular,2024-03-06
+148,Vihaan,Shah,customer148@email.com,Kochi,Kerala,South,VIP,2024-10-12
+149,Suresh,Kumar,customer149@email.com,Nagpur,Maharashtra,West,Regular,2024-06-18
+150,Neha,Pillai,customer150@email.com,Jaipur,Rajasthan,North,Premium,2024-04-21
+151,Sneha,Choudhary,customer151@email.com,Patna,Bihar,East,Regular,2023-09-09
+152,Krishna,Mishra,customer152@email.com,Bangalore,Karnataka,South,Regular,2024-04-20
+153,Neha,Mehta,customer153@email.com,Bhubaneswar,Odisha,East,Regular,2024-05-21
+154,Sai,Banerjee,customer154@email.com,Chandigarh,Punjab,North,Regular,2023-09-22
+155,Krishna,Agarwal,customer155@email.com,Chandigarh,Punjab,North,Premium,2023-10-10
+156,Aarav,Mukherjee,customer156@email.com,Guwahati,Assam,East,VIP,2023-03-29
+157,Vikram,Shah,customer157@email.com,Ahmedabad,Gujarat,West,Regular,2023-09-04
+158,Rahul,Banerjee,customer158@email.com,Kochi,Kerala,South,Regular,2023-01-18
+159,Ishaan,Reddy,customer159@email.com,Bangalore,Karnataka,South,Regular,2023-09-07
+160,Amit,Choudhary,customer160@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-07-20
+161,Diya,Shah,customer161@email.com,Coimbatore,Tamil Nadu,South,VIP,2024-07-17
+162,Diya,Mishra,customer162@email.com,Chandigarh,Punjab,North,Regular,2023-09-15
+163,Vihaan,Joshi,customer163@email.com,Ahmedabad,Gujarat,West,Regular,2024-07-02
+164,Reyansh,Joshi,customer164@email.com,Kolkata,West Bengal,East,Premium,2023-10-11
+165,Rohit,Mukherjee,customer165@email.com,Bhubaneswar,Odisha,East,Regular,2023-04-13
+166,Ishaan,Reddy,customer166@email.com,Pune,Maharashtra,West,Regular,2023-11-06
+167,Suresh,Pillai,customer167@email.com,Mumbai,Maharashtra,West,Regular,2023-02-16
+168,Riya,Iyer,customer168@email.com,Delhi,Delhi,North,Premium,2023-05-10
+169,Vihaan,Sharma,customer169@email.com,Kochi,Kerala,South,Regular,2024-04-25
+170,Aadhya,Das,customer170@email.com,Kochi,Kerala,South,Regular,2023-02-22
+171,Meera,Banerjee,customer171@email.com,Jaipur,Rajasthan,North,Regular,2023-03-08
+172,Isha,Patel,customer172@email.com,Indore,Madhya Pradesh,Central,Regular,2024-12-03
+173,Arjun,Kumar,customer173@email.com,Delhi,Delhi,North,Premium,2023-11-08
+174,Ayaan,Singh,customer174@email.com,Bangalore,Karnataka,South,Regular,2024-03-02
+175,Neha,Agarwal,customer175@email.com,Vadodara,Gujarat,West,Regular,2024-06-19
+176,Aadhya,Mishra,customer176@email.com,Indore,Madhya Pradesh,Central,Regular,2024-08-25
+177,Ishaan,Choudhary,customer177@email.com,Patna,Bihar,East,Premium,2024-09-16
+178,Rohit,Joshi,customer178@email.com,Hyderabad,Telangana,South,Premium,2023-09-28
+179,Sai,Reddy,customer179@email.com,Bangalore,Karnataka,South,Regular,2023-03-18
+180,Aarav,Shah,customer180@email.com,Kolkata,West Bengal,East,Regular,2024-08-31
+181,Ishaan,Verma,customer181@email.com,Kochi,Kerala,South,Regular,2024-12-24
+182,Suresh,Mishra,customer182@email.com,Lucknow,Uttar Pradesh,North,Regular,2023-08-28
+183,Pooja,Choudhary,customer183@email.com,Jaipur,Rajasthan,North,Premium,2023-07-22
+184,Vihaan,Pillai,customer184@email.com,Patna,Bihar,East,Regular,2023-06-02
+185,Sneha,Kumar,customer185@email.com,Jaipur,Rajasthan,North,Regular,2023-06-19
+186,Neha,Choudhary,customer186@email.com,Lucknow,Uttar Pradesh,North,VIP,2024-03-25
+187,Aadhya,Iyer,customer187@email.com,Hyderabad,Telangana,South,Premium,2023-10-06
+188,Riya,Banerjee,customer188@email.com,Coimbatore,Tamil Nadu,South,Regular,2024-09-04
+189,Kavita,Shah,customer189@email.com,Delhi,Delhi,North,Premium,2024-09-10
+190,Aarav,Patel,customer190@email.com,Jaipur,Rajasthan,North,Regular,2024-11-21
+191,Priya,Sharma,customer191@email.com,Bhubaneswar,Odisha,East,VIP,2024-11-19
+192,Priya,Verma,customer192@email.com,Jaipur,Rajasthan,North,Premium,2023-06-29
+193,Kiara,Mishra,customer193@email.com,Kochi,Kerala,South,VIP,2023-07-05
+194,Sara,Banerjee,customer194@email.com,Bhubaneswar,Odisha,East,VIP,2024-04-26
+195,Sara,Das,customer195@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-04-18
+196,Ananya,Shah,customer196@email.com,Kolkata,West Bengal,East,Premium,2023-10-23
+197,Sneha,Pillai,customer197@email.com,Indore,Madhya Pradesh,Central,Regular,2023-04-01
+198,Krishna,Das,customer198@email.com,Chandigarh,Punjab,North,Regular,2024-02-18
+199,Sneha,Sharma,customer199@email.com,Coimbatore,Tamil Nadu,South,Premium,2024-07-09
+200,Sara,Verma,customer200@email.com,Nagpur,Maharashtra,West,Regular,2024-01-06
+201,Rohit,Banerjee,customer201@email.com,Vadodara,Gujarat,West,Premium,2023-02-22
+202,Krishna,Pillai,customer202@email.com,Pune,Maharashtra,West,Regular,2023-10-22
+203,Kavita,Banerjee,customer203@email.com,Nagpur,Maharashtra,West,Regular,2024-10-07
+204,Pooja,Reddy,customer204@email.com,Vadodara,Gujarat,West,Premium,2023-11-15
+205,Aarav,Pillai,customer205@email.com,Guwahati,Assam,East,Regular,2023-08-19
+206,Aadhya,Singh,customer206@email.com,Hyderabad,Telangana,South,Premium,2023-06-07
+207,Deepa,Iyer,customer207@email.com,Kochi,Kerala,South,Regular,2023-10-07
+208,Sneha,Banerjee,customer208@email.com,Patna,Bihar,East,VIP,2023-09-07
+209,Riya,Kumar,customer209@email.com,Nagpur,Maharashtra,West,Regular,2024-09-05
+210,Vikram,Kumar,customer210@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-10-10
+211,Ananya,Mukherjee,customer211@email.com,Patna,Bihar,East,Regular,2023-01-03
+212,Vikram,Iyer,customer212@email.com,Lucknow,Uttar Pradesh,North,Premium,2024-08-16
+213,Meera,Kumar,customer213@email.com,Kochi,Kerala,South,Regular,2024-05-10
+214,Ananya,Pillai,customer214@email.com,Bhopal,Madhya Pradesh,Central,Premium,2024-01-22
+215,Deepa,Das,customer215@email.com,Nagpur,Maharashtra,West,Premium,2024-12-15
+216,Priya,Mehta,customer216@email.com,Ahmedabad,Gujarat,West,Regular,2024-02-25
+217,Ananya,Banerjee,customer217@email.com,Delhi,Delhi,North,Premium,2024-01-26
+218,Amit,Kumar,customer218@email.com,Indore,Madhya Pradesh,Central,Regular,2023-02-07
+219,Kiara,Choudhary,customer219@email.com,Chennai,Tamil Nadu,South,Regular,2023-04-13
+220,Vihaan,Mukherjee,customer220@email.com,Nagpur,Maharashtra,West,VIP,2023-01-16
+221,Sara,Kumar,customer221@email.com,Chennai,Tamil Nadu,South,Regular,2023-09-29
+222,Neha,Mehta,customer222@email.com,Chandigarh,Punjab,North,Premium,2023-12-03
+223,Myra,Das,customer223@email.com,Guwahati,Assam,East,Premium,2024-05-14
+224,Vivaan,Agarwal,customer224@email.com,Guwahati,Assam,East,Regular,2024-10-08
+225,Ayaan,Patel,customer225@email.com,Lucknow,Uttar Pradesh,North,Regular,2023-04-11
+226,Aadhya,Gupta,customer226@email.com,Hyderabad,Telangana,South,Premium,2023-01-30
+227,Ananya,Verma,customer227@email.com,Delhi,Delhi,North,Regular,2024-01-19
+228,Arjun,Reddy,customer228@email.com,Patna,Bihar,East,Regular,2024-08-02
+229,Sai,Gupta,customer229@email.com,Kolkata,West Bengal,East,Regular,2024-01-27
+230,Amit,Reddy,customer230@email.com,Vadodara,Gujarat,West,Regular,2024-08-20
+231,Ayaan,Mishra,customer231@email.com,Chennai,Tamil Nadu,South,Premium,2024-04-15
+232,Amit,Sharma,customer232@email.com,Jaipur,Rajasthan,North,Premium,2024-04-21
+233,Amit,Pillai,customer233@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-03-28
+234,Priya,Iyer,customer234@email.com,Bhopal,Madhya Pradesh,Central,Premium,2024-03-10
+235,Aadhya,Iyer,customer235@email.com,Jaipur,Rajasthan,North,Regular,2024-01-29
+236,Vihaan,Reddy,customer236@email.com,Kochi,Kerala,South,Regular,2024-01-03
+237,Ishaan,Iyer,customer237@email.com,Bhubaneswar,Odisha,East,Regular,2024-11-05
+238,Krishna,Sharma,customer238@email.com,Indore,Madhya Pradesh,Central,Regular,2024-12-03
+239,Deepa,Agarwal,customer239@email.com,Delhi,Delhi,North,Premium,2023-10-21
+240,Neha,Rao,customer240@email.com,Ahmedabad,Gujarat,West,Regular,2023-07-14
+241,Krishna,Kumar,customer241@email.com,Vadodara,Gujarat,West,Premium,2024-10-04
+242,Ishaan,Mishra,customer242@email.com,Delhi,Delhi,North,Regular,2024-01-09
+243,Aditya,Iyer,customer243@email.com,Chennai,Tamil Nadu,South,Regular,2024-03-01
+244,Reyansh,Kumar,customer244@email.com,Kolkata,West Bengal,East,Premium,2024-01-10
+245,Kiara,Nair,customer245@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-09-21
+246,Pooja,Iyer,customer246@email.com,Kochi,Kerala,South,Premium,2023-12-13
+247,Aadhya,Patel,customer247@email.com,Hyderabad,Telangana,South,Regular,2023-08-20
+248,Meera,Pillai,customer248@email.com,Indore,Madhya Pradesh,Central,Regular,2024-02-09
+249,Krishna,Pillai,customer249@email.com,Mumbai,Maharashtra,West,Regular,2024-01-13
+250,Priya,Mehta,customer250@email.com,Jaipur,Rajasthan,North,Premium,2024-01-16
+251,Amit,Reddy,customer251@email.com,Hyderabad,Telangana,South,Regular,2024-09-26
+252,Ananya,Agarwal,customer252@email.com,Guwahati,Assam,East,Regular,2023-03-06
+253,Deepa,Iyer,customer253@email.com,Nagpur,Maharashtra,West,Premium,2023-04-30
+254,Vivaan,Verma,customer254@email.com,Chennai,Tamil Nadu,South,Regular,2024-05-19
+255,Vihaan,Reddy,customer255@email.com,Hyderabad,Telangana,South,Premium,2023-05-19
+256,Aadhya,Rao,customer256@email.com,Indore,Madhya Pradesh,Central,Premium,2024-12-14
+257,Sara,Choudhary,customer257@email.com,Guwahati,Assam,East,Premium,2023-06-08
+258,Rahul,Singh,customer258@email.com,Patna,Bihar,East,Premium,2024-09-22
+259,Krishna,Verma,customer259@email.com,Patna,Bihar,East,Premium,2023-08-11
+260,Aadhya,Reddy,customer260@email.com,Nagpur,Maharashtra,West,Premium,2023-04-12
+261,Riya,Rao,customer261@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-10-10
+262,Vihaan,Mishra,customer262@email.com,Pune,Maharashtra,West,Regular,2023-08-06
+263,Aarav,Verma,customer263@email.com,Vadodara,Gujarat,West,Premium,2023-09-07
+264,Pooja,Choudhary,customer264@email.com,Chennai,Tamil Nadu,South,Regular,2024-07-21
+265,Priya,Joshi,customer265@email.com,Pune,Maharashtra,West,Premium,2023-08-27
+266,Rohit,Kumar,customer266@email.com,Chandigarh,Punjab,North,Premium,2024-09-02
+267,Krishna,Kumar,customer267@email.com,Mumbai,Maharashtra,West,VIP,2024-07-07
+268,Pooja,Gupta,customer268@email.com,Jaipur,Rajasthan,North,Regular,2023-01-27
+269,Aarav,Rao,customer269@email.com,Chennai,Tamil Nadu,South,Premium,2023-09-01
+270,Ananya,Sharma,customer270@email.com,Bhubaneswar,Odisha,East,Regular,2023-02-23
+271,Vikram,Shah,customer271@email.com,Chennai,Tamil Nadu,South,Regular,2023-03-07
+272,Aadhya,Rao,customer272@email.com,Kochi,Kerala,South,Regular,2023-04-22
+273,Kiara,Reddy,customer273@email.com,Nagpur,Maharashtra,West,VIP,2023-02-14
+274,Ishaan,Mishra,customer274@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-02-01
+275,Isha,Mehta,customer275@email.com,Delhi,Delhi,North,Regular,2023-04-21
+276,Suresh,Mishra,customer276@email.com,Kochi,Kerala,South,Regular,2023-03-24
+277,Neha,Kumar,customer277@email.com,Chandigarh,Punjab,North,Regular,2023-10-09
+278,Rahul,Choudhary,customer278@email.com,Vadodara,Gujarat,West,Regular,2023-11-29
+279,Neha,Mukherjee,customer279@email.com,Indore,Madhya Pradesh,Central,Regular,2024-06-01
+280,Sara,Singh,customer280@email.com,Vadodara,Gujarat,West,Premium,2023-04-28
+281,Vikram,Joshi,customer281@email.com,Guwahati,Assam,East,Regular,2023-08-22
+282,Ananya,Mishra,customer282@email.com,Patna,Bihar,East,Regular,2023-04-08
+283,Sara,Das,customer283@email.com,Chandigarh,Punjab,North,Premium,2024-01-19
+284,Amit,Banerjee,customer284@email.com,Chennai,Tamil Nadu,South,Regular,2023-03-29
+285,Sara,Singh,customer285@email.com,Bangalore,Karnataka,South,Premium,2024-01-17
+286,Riya,Verma,customer286@email.com,Chennai,Tamil Nadu,South,Regular,2024-07-29
+287,Ananya,Singh,customer287@email.com,Guwahati,Assam,East,Regular,2024-11-12
+288,Meera,Verma,customer288@email.com,Patna,Bihar,East,VIP,2024-09-06
+289,Diya,Singh,customer289@email.com,Lucknow,Uttar Pradesh,North,Regular,2023-08-06
+290,Amit,Banerjee,customer290@email.com,Chennai,Tamil Nadu,South,Regular,2023-04-21
+291,Meera,Pillai,customer291@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-10-13
+292,Ayaan,Shah,customer292@email.com,Bhubaneswar,Odisha,East,Premium,2024-09-28
+293,Amit,Pillai,customer293@email.com,Vadodara,Gujarat,West,Regular,2024-11-04
+294,Aarav,Gupta,customer294@email.com,Jaipur,Rajasthan,North,Regular,2023-11-13
+295,Diya,Sharma,customer295@email.com,Chandigarh,Punjab,North,Regular,2023-05-27
+296,Amit,Mehta,customer296@email.com,Bhubaneswar,Odisha,East,Regular,2024-10-10
+297,Aditya,Mukherjee,customer297@email.com,Mumbai,Maharashtra,West,Regular,2024-03-05
+298,Ananya,Gupta,customer298@email.com,Nagpur,Maharashtra,West,Regular,2023-11-29
+299,Neha,Patel,customer299@email.com,Bhubaneswar,Odisha,East,Premium,2023-06-09
+300,Rohit,Agarwal,customer300@email.com,Kolkata,West Bengal,East,Regular,2023-03-25
+301,Aadhya,Shah,customer301@email.com,Jaipur,Rajasthan,North,Regular,2024-03-28
+302,Krishna,Joshi,customer302@email.com,Patna,Bihar,East,Premium,2023-04-27
+303,Sara,Singh,customer303@email.com,Bhopal,Madhya Pradesh,Central,Regular,2024-11-25
+304,Isha,Mukherjee,customer304@email.com,Bhubaneswar,Odisha,East,Premium,2023-02-16
+305,Myra,Agarwal,customer305@email.com,Ahmedabad,Gujarat,West,Regular,2023-07-29
+306,Reyansh,Kumar,customer306@email.com,Lucknow,Uttar Pradesh,North,Premium,2023-10-24
+307,Vihaan,Sharma,customer307@email.com,Chandigarh,Punjab,North,Regular,2024-03-16
+308,Arjun,Mehta,customer308@email.com,Kolkata,West Bengal,East,Regular,2023-08-24
+309,Riya,Rao,customer309@email.com,Coimbatore,Tamil Nadu,South,Regular,2023-02-13
+310,Aarav,Mishra,customer310@email.com,Patna,Bihar,East,VIP,2023-11-17
+311,Sara,Choudhary,customer311@email.com,Bhubaneswar,Odisha,East,Regular,2024-10-17
+312,Ishaan,Singh,customer312@email.com,Patna,Bihar,East,Regular,2023-11-29
+313,Pooja,Agarwal,customer313@email.com,Kolkata,West Bengal,East,Regular,2024-12-07
+314,Aditya,Shah,customer314@email.com,Bhopal,Madhya Pradesh,Central,Premium,2023-09-07
+315,Priya,Mehta,customer315@email.com,Patna,Bihar,East,Regular,2024-02-10
+316,Vikram,Das,customer316@email.com,Lucknow,Uttar Pradesh,North,Regular,2023-06-22
+317,Kiara,Singh,customer317@email.com,Bangalore,Karnataka,South,Regular,2023-07-18
+318,Diya,Kumar,customer318@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-05-30
+319,Reyansh,Gupta,customer319@email.com,Jaipur,Rajasthan,North,Premium,2024-11-02
+320,Sai,Banerjee,customer320@email.com,Bangalore,Karnataka,South,Regular,2024-07-31
+321,Aadhya,Choudhary,customer321@email.com,Bhubaneswar,Odisha,East,Premium,2024-10-01
+322,Meera,Das,customer322@email.com,Chandigarh,Punjab,North,Regular,2023-03-11
+323,Aadhya,Iyer,customer323@email.com,Kochi,Kerala,South,Premium,2024-08-28
+324,Diya,Mukherjee,customer324@email.com,Delhi,Delhi,North,Regular,2024-04-17
+325,Vivaan,Verma,customer325@email.com,Nagpur,Maharashtra,West,Regular,2023-10-21
+326,Rahul,Patel,customer326@email.com,Bangalore,Karnataka,South,Premium,2024-06-03
+327,Aadhya,Choudhary,customer327@email.com,Indore,Madhya Pradesh,Central,Regular,2023-02-12
+328,Deepa,Choudhary,customer328@email.com,Nagpur,Maharashtra,West,Premium,2023-11-26
+329,Isha,Mukherjee,customer329@email.com,Vadodara,Gujarat,West,Regular,2023-03-05
+330,Vihaan,Das,customer330@email.com,Nagpur,Maharashtra,West,VIP,2023-03-28
+331,Rahul,Gupta,customer331@email.com,Coimbatore,Tamil Nadu,South,Regular,2024-12-25
+332,Aadhya,Mukherjee,customer332@email.com,Nagpur,Maharashtra,West,Regular,2023-06-12
+333,Diya,Iyer,customer333@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-12-13
+334,Vivaan,Das,customer334@email.com,Vadodara,Gujarat,West,Regular,2023-04-07
+335,Amit,Mehta,customer335@email.com,Guwahati,Assam,East,Regular,2024-11-03
+336,Meera,Kumar,customer336@email.com,Vadodara,Gujarat,West,Regular,2024-08-19
+337,Deepa,Rao,customer337@email.com,Chennai,Tamil Nadu,South,Regular,2024-11-02
+338,Arjun,Agarwal,customer338@email.com,Indore,Madhya Pradesh,Central,Premium,2023-03-28
+339,Riya,Mehta,customer339@email.com,Lucknow,Uttar Pradesh,North,Premium,2023-12-03
+340,Amit,Mukherjee,customer340@email.com,Chennai,Tamil Nadu,South,Regular,2024-11-17
+341,Kiara,Rao,customer341@email.com,Patna,Bihar,East,Regular,2023-11-13
+342,Reyansh,Das,customer342@email.com,Kolkata,West Bengal,East,VIP,2024-05-12
+343,Ayaan,Kumar,customer343@email.com,Pune,Maharashtra,West,Regular,2023-10-30
+344,Kiara,Pillai,customer344@email.com,Hyderabad,Telangana,South,Premium,2024-06-23
+345,Amit,Das,customer345@email.com,Delhi,Delhi,North,Premium,2024-09-24
+346,Neha,Mehta,customer346@email.com,Chennai,Tamil Nadu,South,Regular,2023-07-05
+347,Pooja,Gupta,customer347@email.com,Vadodara,Gujarat,West,Premium,2023-02-14
+348,Diya,Reddy,customer348@email.com,Patna,Bihar,East,VIP,2024-09-17
+349,Rohit,Mishra,customer349@email.com,Lucknow,Uttar Pradesh,North,Regular,2023-09-02
+350,Pooja,Banerjee,customer350@email.com,Lucknow,Uttar Pradesh,North,VIP,2023-07-18
+351,Amit,Choudhary,customer351@email.com,Bhopal,Madhya Pradesh,Central,VIP,2024-04-17
+352,Rohit,Mehta,customer352@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-03-04
+353,Sneha,Joshi,customer353@email.com,Kolkata,West Bengal,East,Premium,2023-05-22
+354,Vivaan,Banerjee,customer354@email.com,Jaipur,Rajasthan,North,Premium,2024-07-21
+355,Suresh,Mukherjee,customer355@email.com,Hyderabad,Telangana,South,Premium,2023-10-19
+356,Rohit,Gupta,customer356@email.com,Bangalore,Karnataka,South,Regular,2024-06-09
+357,Sneha,Shah,customer357@email.com,Chennai,Tamil Nadu,South,Regular,2023-08-16
+358,Kavita,Rao,customer358@email.com,Nagpur,Maharashtra,West,VIP,2024-02-29
+359,Myra,Mukherjee,customer359@email.com,Delhi,Delhi,North,Regular,2024-01-31
+360,Diya,Reddy,customer360@email.com,Bangalore,Karnataka,South,Regular,2023-04-12
+361,Pooja,Kumar,customer361@email.com,Chandigarh,Punjab,North,Regular,2023-10-21
+362,Suresh,Kumar,customer362@email.com,Kochi,Kerala,South,Premium,2024-04-25
+363,Neha,Sharma,customer363@email.com,Nagpur,Maharashtra,West,VIP,2023-01-20
+364,Reyansh,Kumar,customer364@email.com,Jaipur,Rajasthan,North,Regular,2024-09-15
+365,Sara,Singh,customer365@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-09-01
+366,Vihaan,Verma,customer366@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-10-16
+367,Aadhya,Patel,customer367@email.com,Vadodara,Gujarat,West,Regular,2024-05-26
+368,Riya,Sharma,customer368@email.com,Vadodara,Gujarat,West,Premium,2024-08-11
+369,Suresh,Kumar,customer369@email.com,Ahmedabad,Gujarat,West,Regular,2023-01-02
+370,Diya,Reddy,customer370@email.com,Vadodara,Gujarat,West,Regular,2023-07-11
+371,Kiara,Rao,customer371@email.com,Bangalore,Karnataka,South,Regular,2024-06-22
+372,Kiara,Mukherjee,customer372@email.com,Guwahati,Assam,East,Regular,2024-02-04
+373,Vivaan,Mehta,customer373@email.com,Kochi,Kerala,South,VIP,2023-09-17
+374,Diya,Patel,customer374@email.com,Mumbai,Maharashtra,West,Regular,2024-11-03
+375,Rohit,Choudhary,customer375@email.com,Hyderabad,Telangana,South,Premium,2023-12-07
+376,Vivaan,Rao,customer376@email.com,Chennai,Tamil Nadu,South,Regular,2024-10-20
+377,Sneha,Mishra,customer377@email.com,Kolkata,West Bengal,East,VIP,2024-05-05
+378,Pooja,Kumar,customer378@email.com,Kolkata,West Bengal,East,Regular,2024-04-13
+379,Ishaan,Joshi,customer379@email.com,Delhi,Delhi,North,Regular,2023-07-24
+380,Ananya,Iyer,customer380@email.com,Delhi,Delhi,North,Regular,2024-07-10
+381,Krishna,Verma,customer381@email.com,Kochi,Kerala,South,Premium,2023-07-15
+382,Diya,Verma,customer382@email.com,Lucknow,Uttar Pradesh,North,Premium,2023-12-06
+383,Vihaan,Rao,customer383@email.com,Jaipur,Rajasthan,North,Regular,2024-02-14
+384,Kavita,Mehta,customer384@email.com,Nagpur,Maharashtra,West,Regular,2023-07-11
+385,Suresh,Banerjee,customer385@email.com,Kochi,Kerala,South,Regular,2024-06-15
+386,Pooja,Patel,customer386@email.com,Jaipur,Rajasthan,North,Premium,2023-03-22
+387,Neha,Gupta,customer387@email.com,Patna,Bihar,East,Regular,2023-11-25
+388,Aditya,Das,customer388@email.com,Hyderabad,Telangana,South,Premium,2023-11-10
+389,Neha,Shah,customer389@email.com,Nagpur,Maharashtra,West,Regular,2024-03-30
+390,Aadhya,Verma,customer390@email.com,Bhopal,Madhya Pradesh,Central,Premium,2023-12-28
+391,Sara,Nair,customer391@email.com,Vadodara,Gujarat,West,Premium,2023-02-28
+392,Amit,Mehta,customer392@email.com,Bangalore,Karnataka,South,Regular,2024-11-26
+393,Aarav,Kumar,customer393@email.com,Kolkata,West Bengal,East,Premium,2024-11-25
+394,Vivaan,Kumar,customer394@email.com,Nagpur,Maharashtra,West,Regular,2024-10-22
+395,Diya,Mehta,customer395@email.com,Bhopal,Madhya Pradesh,Central,VIP,2023-02-03
+396,Arjun,Mishra,customer396@email.com,Vadodara,Gujarat,West,VIP,2024-01-16
+397,Rohit,Patel,customer397@email.com,Nagpur,Maharashtra,West,Regular,2024-06-26
+398,Myra,Das,customer398@email.com,Bhopal,Madhya Pradesh,Central,Premium,2023-09-13
+399,Aarav,Gupta,customer399@email.com,Hyderabad,Telangana,South,Regular,2024-02-01
+400,Vihaan,Nair,customer400@email.com,Guwahati,Assam,East,Premium,2024-12-21
+401,Reyansh,Agarwal,customer401@email.com,Nagpur,Maharashtra,West,Regular,2024-05-17
+402,Vihaan,Kumar,customer402@email.com,Pune,Maharashtra,West,Premium,2024-04-07
+403,Kavita,Mishra,customer403@email.com,Kolkata,West Bengal,East,VIP,2024-11-29
+404,Amit,Rao,customer404@email.com,Chandigarh,Punjab,North,Premium,2024-07-17
+405,Ishaan,Iyer,customer405@email.com,Guwahati,Assam,East,Premium,2024-12-29
+406,Pooja,Rao,customer406@email.com,Kolkata,West Bengal,East,Regular,2023-05-05
+407,Pooja,Kumar,customer407@email.com,Pune,Maharashtra,West,Regular,2024-05-20
+408,Diya,Pillai,customer408@email.com,Mumbai,Maharashtra,West,Regular,2024-04-23
+409,Arjun,Agarwal,customer409@email.com,Guwahati,Assam,East,Premium,2023-03-09
+410,Myra,Banerjee,customer410@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-02-24
+411,Aditya,Kumar,customer411@email.com,Bhubaneswar,Odisha,East,VIP,2024-10-19
+412,Aadhya,Mishra,customer412@email.com,Bangalore,Karnataka,South,Premium,2023-12-19
+413,Kavita,Pillai,customer413@email.com,Chennai,Tamil Nadu,South,Premium,2023-07-06
+414,Sara,Mukherjee,customer414@email.com,Chennai,Tamil Nadu,South,VIP,2023-02-26
+415,Kiara,Kumar,customer415@email.com,Hyderabad,Telangana,South,Regular,2023-06-15
+416,Deepa,Reddy,customer416@email.com,Chandigarh,Punjab,North,Regular,2024-06-15
+417,Meera,Patel,customer417@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-10-12
+418,Krishna,Kumar,customer418@email.com,Guwahati,Assam,East,Premium,2024-09-21
+419,Aditya,Mukherjee,customer419@email.com,Guwahati,Assam,East,Premium,2024-08-29
+420,Arjun,Gupta,customer420@email.com,Bhubaneswar,Odisha,East,Premium,2024-09-11
+421,Sneha,Choudhary,customer421@email.com,Chandigarh,Punjab,North,Regular,2023-01-30
+422,Vivaan,Choudhary,customer422@email.com,Bangalore,Karnataka,South,Regular,2023-08-04
+423,Sara,Agarwal,customer423@email.com,Bhubaneswar,Odisha,East,Premium,2024-05-24
+424,Ishaan,Iyer,customer424@email.com,Guwahati,Assam,East,Regular,2024-12-02
+425,Ishaan,Mishra,customer425@email.com,Indore,Madhya Pradesh,Central,Regular,2023-03-03
+426,Aadhya,Shah,customer426@email.com,Kolkata,West Bengal,East,Regular,2023-07-28
+427,Neha,Kumar,customer427@email.com,Chandigarh,Punjab,North,Regular,2023-11-23
+428,Myra,Kumar,customer428@email.com,Bhopal,Madhya Pradesh,Central,Premium,2024-06-11
+429,Vihaan,Das,customer429@email.com,Guwahati,Assam,East,Regular,2023-05-06
+430,Aadhya,Reddy,customer430@email.com,Jaipur,Rajasthan,North,Regular,2023-02-21
+431,Myra,Agarwal,customer431@email.com,Lucknow,Uttar Pradesh,North,Regular,2023-06-13
+432,Deepa,Choudhary,customer432@email.com,Chandigarh,Punjab,North,Premium,2023-07-14
+433,Isha,Mukherjee,customer433@email.com,Kolkata,West Bengal,East,Regular,2023-11-12
+434,Aarav,Patel,customer434@email.com,Kochi,Kerala,South,VIP,2024-06-01
+435,Ayaan,Joshi,customer435@email.com,Nagpur,Maharashtra,West,Regular,2023-02-19
+436,Ishaan,Banerjee,customer436@email.com,Delhi,Delhi,North,Regular,2024-10-31
+437,Ishaan,Pillai,customer437@email.com,Kochi,Kerala,South,Regular,2023-04-21
+438,Arjun,Nair,customer438@email.com,Patna,Bihar,East,Premium,2024-02-17
+439,Vivaan,Mehta,customer439@email.com,Bhopal,Madhya Pradesh,Central,Regular,2024-07-29
+440,Diya,Pillai,customer440@email.com,Pune,Maharashtra,West,Regular,2024-01-31
+441,Aadhya,Pillai,customer441@email.com,Coimbatore,Tamil Nadu,South,Regular,2024-09-30
+442,Vihaan,Kumar,customer442@email.com,Vadodara,Gujarat,West,VIP,2024-02-08
+443,Pooja,Das,customer443@email.com,Bhopal,Madhya Pradesh,Central,Regular,2024-01-10
+444,Reyansh,Agarwal,customer444@email.com,Chennai,Tamil Nadu,South,Regular,2024-05-27
+445,Vivaan,Verma,customer445@email.com,Delhi,Delhi,North,Regular,2023-12-08
+446,Kiara,Mishra,customer446@email.com,Kochi,Kerala,South,Regular,2024-06-11
+447,Ananya,Agarwal,customer447@email.com,Chennai,Tamil Nadu,South,Regular,2024-02-07
+448,Vikram,Iyer,customer448@email.com,Vadodara,Gujarat,West,Regular,2024-06-03
+449,Riya,Banerjee,customer449@email.com,Coimbatore,Tamil Nadu,South,Premium,2023-11-03
+450,Sneha,Sharma,customer450@email.com,Kochi,Kerala,South,Regular,2024-11-20
+451,Sara,Choudhary,customer451@email.com,Hyderabad,Telangana,South,Regular,2024-12-05
+452,Neha,Banerjee,customer452@email.com,Mumbai,Maharashtra,West,Regular,2024-11-02
+453,Priya,Reddy,customer453@email.com,Bhubaneswar,Odisha,East,Premium,2024-08-20
+454,Sai,Mukherjee,customer454@email.com,Kochi,Kerala,South,Premium,2024-09-26
+455,Arjun,Reddy,customer455@email.com,Indore,Madhya Pradesh,Central,Regular,2024-12-18
+456,Reyansh,Sharma,customer456@email.com,Hyderabad,Telangana,South,Regular,2024-03-04
+457,Sara,Joshi,customer457@email.com,Chennai,Tamil Nadu,South,Regular,2024-09-18
+458,Meera,Verma,customer458@email.com,Kochi,Kerala,South,Premium,2024-06-15
+459,Riya,Das,customer459@email.com,Pune,Maharashtra,West,VIP,2024-05-04
+460,Myra,Das,customer460@email.com,Coimbatore,Tamil Nadu,South,VIP,2024-04-15
+461,Ananya,Pillai,customer461@email.com,Guwahati,Assam,East,Regular,2024-11-28
+462,Neha,Banerjee,customer462@email.com,Jaipur,Rajasthan,North,Regular,2023-09-10
+463,Riya,Iyer,customer463@email.com,Jaipur,Rajasthan,North,Regular,2023-11-01
+464,Suresh,Joshi,customer464@email.com,Lucknow,Uttar Pradesh,North,Premium,2024-05-15
+465,Isha,Rao,customer465@email.com,Chandigarh,Punjab,North,Regular,2023-10-08
+466,Vihaan,Choudhary,customer466@email.com,Lucknow,Uttar Pradesh,North,Premium,2024-01-24
+467,Sneha,Rao,customer467@email.com,Indore,Madhya Pradesh,Central,VIP,2023-05-30
+468,Vivaan,Iyer,customer468@email.com,Lucknow,Uttar Pradesh,North,VIP,2023-03-22
+469,Deepa,Mishra,customer469@email.com,Bhopal,Madhya Pradesh,Central,Premium,2024-05-05
+470,Reyansh,Pillai,customer470@email.com,Pune,Maharashtra,West,Regular,2024-07-29
+471,Arjun,Singh,customer471@email.com,Jaipur,Rajasthan,North,Premium,2024-08-23
+472,Ayaan,Verma,customer472@email.com,Ahmedabad,Gujarat,West,Premium,2024-06-27
+473,Rahul,Reddy,customer473@email.com,Ahmedabad,Gujarat,West,Regular,2024-02-28
+474,Suresh,Banerjee,customer474@email.com,Chandigarh,Punjab,North,Regular,2023-05-21
+475,Riya,Gupta,customer475@email.com,Mumbai,Maharashtra,West,Regular,2024-05-02
+476,Rahul,Joshi,customer476@email.com,Kochi,Kerala,South,Premium,2023-10-22
+477,Ishaan,Verma,customer477@email.com,Chandigarh,Punjab,North,VIP,2023-04-02
+478,Ayaan,Pillai,customer478@email.com,Bhubaneswar,Odisha,East,Premium,2023-02-08
+479,Sara,Gupta,customer479@email.com,Kolkata,West Bengal,East,VIP,2023-02-07
+480,Pooja,Banerjee,customer480@email.com,Indore,Madhya Pradesh,Central,Regular,2023-10-24
+481,Aarav,Iyer,customer481@email.com,Delhi,Delhi,North,Regular,2023-04-20
+482,Ishaan,Mishra,customer482@email.com,Chandigarh,Punjab,North,VIP,2024-07-10
+483,Isha,Kumar,customer483@email.com,Coimbatore,Tamil Nadu,South,Premium,2024-04-24
+484,Reyansh,Singh,customer484@email.com,Jaipur,Rajasthan,North,Regular,2024-04-14
+485,Suresh,Gupta,customer485@email.com,Jaipur,Rajasthan,North,Regular,2023-12-12
+486,Priya,Joshi,customer486@email.com,Lucknow,Uttar Pradesh,North,Regular,2024-10-16
+487,Sneha,Shah,customer487@email.com,Indore,Madhya Pradesh,Central,Regular,2023-03-30
+488,Amit,Singh,customer488@email.com,Indore,Madhya Pradesh,Central,Regular,2023-05-24
+489,Ananya,Reddy,customer489@email.com,Kochi,Kerala,South,Regular,2024-01-28
+490,Aadhya,Nair,customer490@email.com,Ahmedabad,Gujarat,West,VIP,2023-11-06
+491,Vikram,Choudhary,customer491@email.com,Bhubaneswar,Odisha,East,Regular,2024-10-31
+492,Suresh,Reddy,customer492@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-05-02
+493,Ishaan,Gupta,customer493@email.com,Nagpur,Maharashtra,West,Regular,2024-05-29
+494,Suresh,Singh,customer494@email.com,Lucknow,Uttar Pradesh,North,Premium,2023-10-30
+495,Neha,Reddy,customer495@email.com,Bhopal,Madhya Pradesh,Central,Regular,2023-05-17
+496,Arjun,Mishra,customer496@email.com,Kochi,Kerala,South,Premium,2024-09-12
+497,Sara,Pillai,customer497@email.com,Bhopal,Madhya Pradesh,Central,VIP,2024-07-04
+498,Rohit,Reddy,customer498@email.com,Pune,Maharashtra,West,Premium,2024-09-02
+499,Kiara,Mishra,customer499@email.com,Bangalore,Karnataka,South,Regular,2024-01-06
+500,Deepa,Choudhary,customer500@email.com,Bangalore,Karnataka,South,Regular,2024-07-14

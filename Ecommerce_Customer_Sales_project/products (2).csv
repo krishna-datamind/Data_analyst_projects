@@ -1,0 +1,29 @@
+product_id,product_name,category,unit_price,cost_price
+1,Smartphone,Electronics,42086.64,8561.32
+2,Laptop,Electronics,61833.01,19515.58
+3,Tablet,Electronics,31653.18,7855.73
+4,Headphones,Electronics,5921.92,1126.38
+5,Smartwatch,Electronics,8865.94,2443.83
+6,Bluetooth Speaker,Electronics,2781.93,519.47
+7,T-Shirt,Clothing,458.33,193.62
+8,Jeans,Clothing,2040.6,556.46
+9,Jacket,Clothing,3854.69,911.79
+10,Kurta,Clothing,543.54,294.53
+11,Sneakers,Clothing,1211.46,691.52
+12,Formal Shirt,Clothing,738.76,388.98
+13,Mixer Grinder,Home & Kitchen,4801.54,1378.81
+14,Air Purifier,Home & Kitchen,5783.32,4064.88
+15,Water Purifier,Home & Kitchen,19833.65,5321.8
+16,Cookware Set,Home & Kitchen,2504.82,844.49
+17,Bedsheet Set,Home & Kitchen,770.86,362.27
+18,LED Bulb Pack,Home & Kitchen,637.57,167.46
+19,Fiction Novel,Books,318.51,121.8
+20,Non-Fiction,Books,469.12,164.2
+21,Technical Book,Books,815.25,211.23
+22,Self-Help,Books,489.24,161.22
+23,Children Book,Books,139.9,80.11
+24,Face Cream,Beauty,354.22,169.5
+25,Shampoo,Beauty,405.49,81.69
+26,Perfume,Beauty,2946.81,396.09
+27,Lipstick,Beauty,956.18,168.49
+28,Sunscreen,Beauty,550.95,187.92
